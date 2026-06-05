@@ -1,0 +1,21 @@
+{
+  "id": "worldx-map-editor",
+  "name": "WorldX 瓦片地图编辑器",
+  "version": "2.0.0",
+  "description": "瓦片式地图编辑器：素材管理、分层编辑、AI辅助布局、走动测试、JSON导出",
+  "author": "ClawPet",
+  "type": "desk-plugin",
+  "entry": "adapter.js",
+  "permissions": [
+    "ui.panel",
+    "ui.menu",
+    "ui.command",
+    "ui.chatInput",
+    "character.read",
+    "storage"
+  ],
+  "dependencies": {},
+  "activateOn": "startup",
+  "core": false,
+  "apiVersion": "2.0"
+}

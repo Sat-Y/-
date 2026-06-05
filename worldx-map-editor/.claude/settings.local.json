@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:codebuddy.woa.com)",
+      "Bash(xargs grep -l \"model\\\\|apiBase\\\\|api_key\\\\|apiKey\")",
+      "Bash(xargs grep -l \"model\\\\|apiBase\\\\|chatUrl\\\\|ai-config\\\\|venus\\\\|codebuddy\")",
+      "Bash(xargs grep -l \"ai-config\\\\|availableProviders\")",
+      "Bash(curl -s -X POST \"http://g.higame.woa.com:3100/api/chat\" -H \"Content-Type: application/json\" -d '{\"model\":\"claude-sonnet-4-20250514\",\"message\":[{\"type\":\"text\",\"text\":\"Reply with just: hello\"}]}')",
+      "Bash(curl -s -X POST \"http://g.higame.woa.com:3100/api/chat\" -H \"Content-Type: application/json\" -d '{\"model\":\"claude-4-sonnet\",\"message\":[{\"type\":\"text\",\"text\":\"Reply with just: hello\"}]}')",
+      "Bash(curl -s -X POST \"http://g.higame.woa.com:3100/api/chat\" -H \"Content-Type: application/json\" -d '{\"model\":\"claude-3.5-sonnet\",\"message\":[{\"type\":\"text\",\"text\":\"Reply with just: hello\"}]}')",
+      "Bash(curl -s -X POST \"http://g.higame.woa.com:3100/api/chat\" -H \"Content-Type: application/json\" -d '{\"model\":\"gemini-2.0-flash\",\"message\":[{\"type\":\"text\",\"text\":\"Reply with just: hello\"}]}')",
+      "Bash(curl -s -X POST \"http://g.higame.woa.com:3100/api/chat\" -H \"Content-Type: application/json\" -d '{\"model\":\"gemini-2.0-flash\",\"message\":[{\"type\":\"text\",\"text\":\"Output ONLY this JSON, no other text: {\\\\\"test\\\\\":true,\\\\\"items\\\\\":[1,2,3]}\"}]}')",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(node -e \"import\\('./services/ai-layout.js'\\).catch\\(e => console.error\\(e.message\\)\\)\")",
+      "Bash(node -c services/ai-layout.js)",
+      "Bash(node -c engine/renderer.js)",
+      "Bash(node -c engine/map-store.js)",
+      "Bash(node -c services/asset-library.js)",
+      "Bash(node -c adapter.js)",
+      "Bash(grep -n \"^\\\\s*\\\\\\\\\\\\\\\\\" services/ai-layout.js)",
+      "Bash(node -e ' *)",
+      "Bash(node --input-type=module -e \"import\\('./services/ai-layout.js'\\)\")",
+      "Bash(node --input-type=module -e \"import\\('./adapter.js'\\)\")",
+      "Bash(node --input-type=module -e \"import\\('./engine/map-store.js'\\).then\\(m => console.log\\(Object.keys\\(m\\)\\)\\)\")",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(node -c ui/panel-canvas.js)",
+      "Bash(node -c ui/panel-left.js)"
+    ]
+  }
+}

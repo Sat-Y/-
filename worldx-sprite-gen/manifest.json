@@ -1,0 +1,23 @@
+{
+  "id": "worldx-sprite-gen",
+  "name": "WorldX 精灵图生成器",
+  "version": "1.0.0",
+  "description": "AI 生成角色四方向行走精灵图（WASD），包含自动网格对齐、绿幕抠图、帧归一化后处理管线。",
+  "author": "ClawPet",
+  "type": "desk-plugin",
+  "entry": "adapter.js",
+  "permissions": [
+    "ui.panel",
+    "ui.command",
+    "ui.menu",
+    "chat.send",
+    "character.read",
+    "pet.query",
+    "bubble.show",
+    "storage"
+  ],
+  "dependencies": {},
+  "activateOn": "startup",
+  "core": false,
+  "apiVersion": "2.0"
+}
